@@ -1,10 +1,11 @@
 # Comandos de Python
 # Crear un ambiente virtual
-python3 -m venv .venv
+python -m venv .venv
 # activar ambiente virtual
 source .venv/bin/activate
+cd .venv/Scripts 
 # instalar librerias dedes archivo requirements
-pip3 install -r requirenments.txt 
+pip install -r requirements.txt 
 
 comandos de Git
 # revisar estado
